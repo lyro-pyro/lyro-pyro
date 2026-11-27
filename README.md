@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="AVULA SUBHANG" />
+<img src="assets/banner.svg?v=2" width="100%" alt="AVULA SUBHANG" />
 
 </div>
 
