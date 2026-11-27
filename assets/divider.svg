@@ -1,4 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 12" width="900" height="12">
-  <rect width="900" height="12" fill="none"/>
-  <line x1="0" y1="6" x2="900" y2="6" stroke="#4AF626" stroke-width="2" stroke-dasharray="14 10" opacity="0.75"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 24" width="900" height="24">
+  <defs>
+    <linearGradient id="wave-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1117" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#448FA3" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#68C5DB" stop-opacity="0.7"/>
+      <stop offset="75%" stop-color="#448FA3" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M0,12 Q75,2 150,12 T300,12 T450,12 T600,12 T750,12 T900,12" fill="none" stroke="url(#wave-grad)" stroke-width="1.5"/>
 </svg>
