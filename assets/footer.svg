@@ -2,9 +2,10 @@
   <defs>
     <linearGradient id="f-wave" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0d1117" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#448FA3" stop-opacity="0.45"/>
+      <stop offset="30%" stop-color="#388BFD" stop-opacity="0.4"/>
+      <stop offset="70%" stop-color="#5CB828" stop-opacity="0.4"/>
       <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <path d="M0,12 Q75,2 150,12 T300,12 T450,12 T600,12 T750,12 T900,12" fill="none" stroke="url(#f-wave)" stroke-width="1.5"/>
+  <path d="M0,12 Q75,3 150,12 T300,12 T450,12 T600,12 T750,12 T900,12" fill="none" stroke="url(#f-wave)" stroke-width="1.5"/>
 </svg>

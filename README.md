@@ -4,15 +4,15 @@
 
 </div>
 
-<br/>
+<br/><br/>
 
 <img src="assets/divider.svg" width="100%" />
 
-<br/>
+<br/><br/>
 
 <img src="assets/title-stack.svg" width="100%" alt="TECH STACK" />
 
-<br/>
+<br/><br/>
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,java,js,html,css,react,nextjs,tailwind&theme=dark" alt="Tech Stack Row 1" />
@@ -20,19 +20,19 @@
   <img src="https://skillicons.dev/icons?i=nodejs,fastapi,pytorch,tensorflow,opencv,docker,postgresql,redis&theme=dark" alt="Tech Stack Row 2" />
 </div>
 
-<br/>
+<br/><br/>
 
 <img src="assets/divider.svg" width="100%" />
 
-<br/>
+<br/><br/>
 
 <img src="assets/title-projects.svg" width="100%" alt="PROJECTS" />
 
-<br/>
+<br/><br/>
 
 <table width="100%" border="0" cellspacing="0" cellpadding="0">
 <tr>
-<td width="48%" valign="top" style="padding: 22px 20px; background-color: #0d1117; border: 1px solid #30363d; border-radius: 8px;">
+<td width="48%" valign="top" style="padding: 24px 22px; background-color: #0d1117; border: 1px solid #30363d; border-radius: 8px;">
 
 **[Heimdall AI](https://github.com/lyro-pyro/heimdall)**
 
@@ -40,7 +40,7 @@
 
 <br/>
 
-![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=68C5DB)
+![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=388BFD)
 ![Security](https://img.shields.io/badge/Threat_Intel-161b22?style=flat-square)
 ![MITRE](https://img.shields.io/badge/MITRE_ATT%26CK-161b22?style=flat-square)
 
@@ -50,7 +50,7 @@
 
 </td>
 <td width="4%"></td>
-<td width="48%" valign="top" style="padding: 22px 20px; background-color: #0d1117; border: 1px solid #30363d; border-radius: 8px;">
+<td width="48%" valign="top" style="padding: 24px 22px; background-color: #0d1117; border: 1px solid #30363d; border-radius: 8px;">
 
 **[C.O.V.E.R.T](https://github.com/lyro-pyro/C.O.V.E.R.T)**
 
@@ -58,7 +58,7 @@
 
 <br/>
 
-![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=68C5DB)
+![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=388BFD)
 ![Blockchain](https://img.shields.io/badge/On--chain-161b22?style=flat-square)
 ![Privacy](https://img.shields.io/badge/ZK_Privacy-161b22?style=flat-square)
 
@@ -68,9 +68,9 @@
 
 </td>
 </tr>
-<tr><td colspan="3" height="16"></td></tr>
+<tr><td colspan="3" height="20"></td></tr>
 <tr>
-<td width="48%" valign="top" style="padding: 22px 20px; background-color: #0d1117; border: 1px solid #30363d; border-radius: 8px;">
+<td width="48%" valign="top" style="padding: 24px 22px; background-color: #0d1117; border: 1px solid #30363d; border-radius: 8px;">
 
 **[Brain Tumour Segmentation](https://github.com/lyro-pyro/Brain-Tumor-Segmentation-with-U-Net)**
 
@@ -78,8 +78,8 @@
 
 <br/>
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-161b22?style=flat-square&logo=tensorflow&logoColor=68C5DB)
-![Keras](https://img.shields.io/badge/Keras-161b22?style=flat-square&logo=keras&logoColor=68C5DB)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-161b22?style=flat-square&logo=tensorflow&logoColor=5CB828)
+![Keras](https://img.shields.io/badge/Keras-161b22?style=flat-square&logo=keras&logoColor=5CB828)
 ![Accuracy](https://img.shields.io/badge/99.7%25_Accuracy-161b22?style=flat-square)
 
 <br/>
@@ -88,7 +88,7 @@
 
 </td>
 <td width="4%"></td>
-<td width="48%" valign="top" style="padding: 22px 20px; background-color: #0d1117; border: 1px solid #30363d; border-radius: 8px;">
+<td width="48%" valign="top" style="padding: 24px 22px; background-color: #0d1117; border: 1px solid #30363d; border-radius: 8px;">
 
 **[Deepfake Detection Lab](https://github.com/lyro-pyro/Deepfake-Detection-Tool-Using-Machine-Learning)**
 
@@ -96,8 +96,8 @@
 
 <br/>
 
-![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=68C5DB)
-![OpenCV](https://img.shields.io/badge/Computer_Vision-161b22?style=flat-square&logo=opencv&logoColor=68C5DB)
+![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=388BFD)
+![OpenCV](https://img.shields.io/badge/Computer_Vision-161b22?style=flat-square&logo=opencv&logoColor=5CB828)
 ![ML](https://img.shields.io/badge/Machine_Learning-161b22?style=flat-square)
 
 <br/>
@@ -108,6 +108,6 @@
 </tr>
 </table>
 
-<br/>
+<br/><br/>
 
 <img src="assets/footer.svg" width="100%" />

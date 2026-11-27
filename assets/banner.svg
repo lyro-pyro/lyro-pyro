@@ -1,20 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 160" width="900" height="160">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 150" width="900" height="150">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="sky-bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="50%" stop-color="#0a1929"/>
+      <stop offset="50%" stop-color="#0a2540"/>
       <stop offset="100%" stop-color="#0d1117"/>
     </linearGradient>
-    <linearGradient id="text-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#68C5DB"/>
-      <stop offset="50%" stop-color="#e6edf3"/>
-      <stop offset="100%" stop-color="#58a6ff"/>
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1117" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#388BFD" stop-opacity="0.7"/>
+      <stop offset="70%" stop-color="#5CB828" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
   <style>
     .name-pulse {
-      animation: softPulse 4s ease-in-out infinite;
+      animation: softPulse 4.5s ease-in-out infinite;
     }
     @keyframes softPulse {
       0%, 100% { opacity: 1; }
@@ -22,8 +23,10 @@
     }
   </style>
 
-  <rect width="900" height="160" rx="8" fill="url(#bg)"/>
-  <rect x="0.5" y="0.5" width="899" height="159" rx="8" fill="none" stroke="#30363d" stroke-width="1"/>
+  <rect width="900" height="150" rx="8" fill="url(#sky-bg)"/>
+  <rect x="0.5" y="0.5" width="899" height="149" rx="8" fill="none" stroke="#30363d" stroke-width="1"/>
 
-  <text class="name-pulse" x="450" y="92" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="8" fill="url(#text-grad)">AVULA SUBHANG</text>
+  <text class="name-pulse" x="450" y="84" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="8" fill="#F0F6FC">AVULA SUBHANG</text>
+
+  <rect x="250" y="102" width="400" height="1.5" fill="url(#accent-line)"/>
 </svg>
