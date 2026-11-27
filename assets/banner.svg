@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260">
+  <defs>
+    <!-- Nebula radial gradients -->
+    <radialGradient id="n1" cx="22%" cy="58%" r="42%">
+      <stop offset="0%" stop-color="#FF8A36" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#FA48B5" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#090A0F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="n2" cx="78%" cy="38%" r="45%">
+      <stop offset="0%" stop-color="#35DDF2" stop-opacity="0.40"/>
+      <stop offset="50%" stop-color="#9566FF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#090A0F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="n3" cx="50%" cy="52%" r="38%">
+      <stop offset="0%" stop-color="#FA48B5" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#090A0F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="n4" cx="68%" cy="18%" r="32%">
+      <stop offset="0%" stop-color="#9566FF" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#090A0F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="n5" cx="15%" cy="22%" r="28%">
+      <stop offset="0%" stop-color="#35DDF2" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#090A0F" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Rainbow flow gradient -->
+    <linearGradient id="flow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#FF8A36" stop-opacity="0"/>
+      <stop offset="12%"  stop-color="#FF8A36"/>
+      <stop offset="30%"  stop-color="#FA48B5"/>
+      <stop offset="52%"  stop-color="#9566FF"/>
+      <stop offset="72%"  stop-color="#35DDF2"/>
+      <stop offset="88%"  stop-color="#35DDF2"/>
+      <stop offset="100%" stop-color="#35DDF2" stop-opacity="0"/>
+    </linearGradient>
+    <!-- Text gradient -->
+    <linearGradient id="tg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#35DDF2"/>
+      <stop offset="35%"  stop-color="#FA48B5"/>
+      <stop offset="70%"  stop-color="#FF8A36"/>
+      <stop offset="100%" stop-color="#9566FF"/>
+    </linearGradient>
+    <!-- Glow filter for text -->
+    <filter id="tglow" x="-25%" y="-80%" width="150%" height="260%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="8" result="b1"/>
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3" result="b2"/>
+      <feMerge><feMergeNode in="b1"/><feMergeNode in="b2"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <!-- Soft blur for nebula layers -->
+    <filter id="nb">
+      <feGaussianBlur stdDeviation="35"/>
+    </filter>
+    <!-- Subtle glow for flow paths -->
+    <filter id="pg" x="-5%" y="-200%" width="110%" height="500%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <!-- Bottom rainbow bar gradient -->
+    <linearGradient id="bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#FF8A36"/>
+      <stop offset="25%"  stop-color="#FA48B5"/>
+      <stop offset="50%"  stop-color="#9566FF"/>
+      <stop offset="75%"  stop-color="#35DDF2"/>
+      <stop offset="100%" stop-color="#FF8A36"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .nb1 { animation: pulse1 6s ease-in-out infinite; }
+    .nb2 { animation: pulse2 7s ease-in-out infinite; }
+    .nb3 { animation: pulse3 5s ease-in-out infinite; }
+    @keyframes pulse1 { 0%,100%{opacity:1} 50%{opacity:0.6} }
+    @keyframes pulse2 { 0%,100%{opacity:0.85} 50%{opacity:1} }
+    @keyframes pulse3 { 0%,100%{opacity:0.7} 50%{opacity:1} }
+  </style>
+
+  <!-- ░ BACKGROUND ░ -->
+  <rect width="900" height="260" fill="#090A0F"/>
+
+  <!-- ░ NEBULA GLOWS ░ -->
+  <rect class="nb1" width="900" height="260" fill="url(#n1)" filter="url(#nb)"/>
+  <rect class="nb2" width="900" height="260" fill="url(#n2)" filter="url(#nb)"/>
+  <rect class="nb3" width="900" height="260" fill="url(#n3)" filter="url(#nb)"/>
+  <rect         width="900" height="260" fill="url(#n4)" filter="url(#nb)"/>
+  <rect         width="900" height="260" fill="url(#n5)" filter="url(#nb)"/>
+
+  <!-- ░ STAR FIELD ░ -->
+  <circle cx="42"  cy="28"  r="1.1" fill="#fff" opacity="0.85"/>
+  <circle cx="118" cy="14"  r="0.7" fill="#fff" opacity="0.60"/>
+  <circle cx="228" cy="40"  r="0.9" fill="#35DDF2" opacity="0.75"/>
+  <circle cx="314" cy="18"  r="0.6" fill="#fff" opacity="0.50"/>
+  <circle cx="443" cy="9"   r="1.0" fill="#fff" opacity="0.90"/>
+  <circle cx="512" cy="36"  r="0.8" fill="#FA48B5" opacity="0.70"/>
+  <circle cx="601" cy="21"  r="0.9" fill="#fff" opacity="0.65"/>
+  <circle cx="678" cy="11"  r="1.2" fill="#fff" opacity="0.80"/>
+  <circle cx="748" cy="33"  r="0.7" fill="#35DDF2" opacity="0.65"/>
+  <circle cx="833" cy="17"  r="0.9" fill="#fff" opacity="0.72"/>
+  <circle cx="879" cy="44"  r="0.6" fill="#9566FF" opacity="0.80"/>
+  <circle cx="82"  cy="78"  r="0.7" fill="#fff" opacity="0.45"/>
+  <circle cx="171" cy="92"  r="1.0" fill="#FF8A36" opacity="0.55"/>
+  <circle cx="285" cy="72"  r="0.6" fill="#fff" opacity="0.40"/>
+  <circle cx="384" cy="84"  r="0.8" fill="#fff" opacity="0.60"/>
+  <circle cx="488" cy="88"  r="1.0" fill="#35DDF2" opacity="0.50"/>
+  <circle cx="622" cy="76"  r="0.7" fill="#fff" opacity="0.70"/>
+  <circle cx="722" cy="90"  r="0.9" fill="#9566FF" opacity="0.55"/>
+  <circle cx="802" cy="66"  r="0.6" fill="#fff" opacity="0.50"/>
+  <circle cx="863" cy="86"  r="1.0" fill="#FA48B5" opacity="0.50"/>
+  <circle cx="30"  cy="145" r="0.8" fill="#fff" opacity="0.40"/>
+  <circle cx="142" cy="162" r="0.6" fill="#35DDF2" opacity="0.50"/>
+  <circle cx="244" cy="172" r="0.9" fill="#fff" opacity="0.60"/>
+  <circle cx="352" cy="152" r="0.7" fill="#fff" opacity="0.40"/>
+  <circle cx="432" cy="166" r="1.0" fill="#FF8A36" opacity="0.48"/>
+  <circle cx="552" cy="158" r="0.6" fill="#fff" opacity="0.58"/>
+  <circle cx="662" cy="170" r="0.8" fill="#9566FF" opacity="0.48"/>
+  <circle cx="762" cy="156" r="0.7" fill="#fff" opacity="0.68"/>
+  <circle cx="844" cy="168" r="0.9" fill="#35DDF2" opacity="0.48"/>
+  <circle cx="58"  cy="208" r="0.7" fill="#FA48B5" opacity="0.45"/>
+  <circle cx="192" cy="218" r="0.8" fill="#fff" opacity="0.38"/>
+  <circle cx="322" cy="213" r="0.6" fill="#fff" opacity="0.48"/>
+  <circle cx="462" cy="223" r="0.9" fill="#35DDF2" opacity="0.38"/>
+  <circle cx="582" cy="207" r="0.7" fill="#9566FF" opacity="0.48"/>
+  <circle cx="702" cy="216" r="0.6" fill="#fff" opacity="0.38"/>
+  <circle cx="824" cy="206" r="0.8" fill="#FF8A36" opacity="0.45"/>
+
+  <!-- ░ LIQUID FLOW LINES ░ -->
+  <path d="M0,170 C120,130 240,195 390,152 C530,110 650,168 790,122 C860,98 900,108 900,108"
+        stroke="url(#flow)" stroke-width="1.6" fill="none" filter="url(#pg)" opacity="0.55"/>
+  <path d="M0,188 C160,148 310,202 460,162 C610,122 730,178 900,148"
+        stroke="url(#flow)" stroke-width="1.0" fill="none" opacity="0.30"/>
+  <path d="M0,82 C200,58 380,105 530,72 C680,40 820,78 900,62"
+        stroke="url(#flow)" stroke-width="0.8" fill="none" opacity="0.22"/>
+  <path d="M-20,220 C200,110 480,195 940,85"
+        stroke="url(#flow)" stroke-width="4" fill="none" opacity="0.07"/>
+  <path d="M0,140 C250,88 500,165 760,110 C840,90 900,100 900,100"
+        stroke="url(#flow)" stroke-width="0.6" fill="none" opacity="0.18"/>
+
+  <!-- ░ NAME ░ -->
+  <text x="450" y="118"
+        text-anchor="middle"
+        font-family="'Courier New', 'Lucida Console', monospace"
+        font-size="52" font-weight="900" letter-spacing="10"
+        fill="url(#tg)" filter="url(#tglow)">AVULA SUBHANG</text>
+
+  <!-- ░ SUBTITLE ░ -->
+  <text x="450" y="156"
+        text-anchor="middle"
+        font-family="'Courier New', 'Lucida Console', monospace"
+        font-size="12" font-weight="400" letter-spacing="5"
+        fill="#9298A5">COMPUTER SCIENCE UNDERGRADUATE</text>
+
+  <!-- ░ BOTTOM ACCENT ░ -->
+  <rect x="0" y="252" width="900" height="4" fill="url(#bar)" opacity="0.90"/>
+  <rect x="0" y="256" width="900" height="1.5" fill="url(#bar)" opacity="0.35"/>
+</svg>
